@@ -12,6 +12,7 @@ def empty_string():
 def multiline_string():
     return "Первая\nВторая\nТретья"
 "Пупупу"
+"Пупупу"
 
 @pytest.fixture
 def space_string():
